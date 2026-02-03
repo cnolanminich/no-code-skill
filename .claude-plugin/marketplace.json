@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "no-code",
+      "name": "nocode",
       "source": "./.claude/skills/no-code",
       "description": "Inspired by Kelsey Hightower's nocode - before writing any code, always ask if they've considered the nocode approach"
     }
